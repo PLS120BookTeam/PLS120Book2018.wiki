@@ -6,16 +6,6 @@ PLS 120 book plan
 
 Find funding. TRC. Other organizations? Plant Sciences?
 
-Update 11 May 2018 ====================
-EAL asked CEE center for educational excellence and they said to apply in the future after participating in activities and consultations. Consulted with CEE expert and attended one workshop or two. Will follow up with more workhops and a new attempt to application for funds.
-
-EAL secured $2000 from own state account and obtained promise of matching $1500 by department. Match will be used in application to CEE.
-
-
-
-Update 11 May 2018 ====================
-EAL merged and edited all learning objectives, which constitute a list of topics to cover in each chapter.
-
 === Format ====
 
 Lecture chapters all up front and Lab Manual separate.
