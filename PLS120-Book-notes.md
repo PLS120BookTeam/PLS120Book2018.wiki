@@ -9,21 +9,23 @@ Find funding. TRC. Other organizations? Plant Sciences?
 === Format ====
 
 Lecture chapters all up front and Lab Manual separate.
-Integrate R and lecture? Yes. Follow format Statistical Rethinking and Kéry’s books.
+Integrate R and lecture? Yes. Read Statistical Rethinking and Kéry’s books.
 
 Update 11 May 2018 ====================
+
+EAL asked CEE center for educational excellence and they said to apply in the future after participating in activities and consultations. Consulted with CEE expert and attended one workshop or two. Will follow up with more workhops and a new attempt to application for funds.
+
+EAL secured $2000 from own state account and obtained promise of matching $1500 by department. Match will be used in application to CEE.
+
+
+Update 11 May 2018 ====================
+
+EAL merged and edited all learning objectives, which constitute a list of topics to cover in each chapter.
+
+
+Update 11 May 2018 ====================
+
 Lab sections were added to each chapter on the basis of the consultant's recommendation. Not all chapters will have labs. Chapter-lab pairs to be specified, but should be obvious.
-
-=== Labs ====
-
-Use Plant Science labs as in Canvas
-Translate Plant Science labs to Animal Science data posted in Canvas
-
-Lab translation assignments (start anytime)
-Cale 1 & 2
-Stephanie 3 & 4
-Emilio 5, 6 & 7
-Jennifer 8 & 9
 
 
 === Collaboration ====
@@ -43,6 +45,7 @@ We will work together by chapter, but nonlinear work will be possible at any tim
 Work by section, topic or “function” (e.g. formulas vs code)? TBD
 
 Update 11 May 2018 ====================
+
 We are using GitHub and it seems to be working.
 We have a master brach that each can fork, work on and submit back with a pull request. Once we have pull requests from all, EAL will solve conflicts and merge to master, and the process will be repeated.
 
@@ -50,7 +53,7 @@ Notes 7 June 2018 ====================
 
 The numbering of labs has to be resolved. The original lab order number might become confusing because it differs from the number of the chapter where lab is included.
 
-Remember to add {#...} to each location that we want to cross-reference.
+Remember to add {#label} to each section that we want to cross-reference using label.
 
 Data should be included in the R code read.table() to avoid the need for external files.
 
