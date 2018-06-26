@@ -11,4 +11,5 @@ There are 4 pages in this wiki so far (see edit date-time)
 
 [[Home|Home]]
 
-[[Contents and organization|Contents and organization]]
+[[Content and organization|Content and organization]]
+
