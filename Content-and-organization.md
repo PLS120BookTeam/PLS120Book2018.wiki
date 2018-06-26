@@ -21,3 +21,16 @@ Cale 1 & 2
 Stephanie 3 & 4
 Emilio 5, 6 & 7
 Jennifer 8 & 9
+
+References for data curation =============================== 
+
+FAIR data:
+https://www.nature.com/articles/sdata201618
+https://www.force11.org/group/fairgroup/fairprinciples
+
+For tidy data, Data carpentry has some good guidelines:
+http://www.datacarpentry.org/semester-biology/materials/tidy-data/
+
+New England Collaborative Data Management Curriculum has extensive material and lesson plans on data management:
+https://library.umassmed.edu/necdmc/modules
+
