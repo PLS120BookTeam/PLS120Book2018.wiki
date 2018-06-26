@@ -49,14 +49,3 @@ Update 11 May 2018 ====================
 We are using GitHub and it seems to be working.
 We have a master brach that each can fork, work on and submit back with a pull request. Once we have pull requests from all, EAL will solve conflicts and merge to master, and the process will be repeated.
 
-References for data curation:
-
-FAIR data:
-https://www.nature.com/articles/sdata201618
-https://www.force11.org/group/fairgroup/fairprinciples
-
-For tidy data, Data carpentry has some good guidelines:
-http://www.datacarpentry.org/semester-biology/materials/tidy-data/
-
-New England Collaborative Data Management Curriculum has extensive material and lesson plans on data management:
-https://library.umassmed.edu/necdmc/modules
