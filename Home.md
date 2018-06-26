@@ -14,3 +14,5 @@ There are 4 pages in this wiki so far (see edit date-time)
 [[Content and organization|Content and organization]]
 
 [[Issues, tips and tricks|Issues, tips and tricks]]
+
+[[PLS120 Book notes|PLS120 Book notes]
