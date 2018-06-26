@@ -12,15 +12,6 @@ EAL asked CEE center for educational excellence and they said to apply in the fu
 EAL secured $2000 from own state account and obtained promise of matching $1500 by department. Match will be used in application to CEE.
 
 
-=== Topics ====
-
-What should we add/remove to the current book?
-No need to give instructions to install R.
-Remove tally for frequency table (make into R code).
-Remove stem and leaf.
-Expand concepts of sampling distribution in first page Ch. 04
-
-Look for examples, figures, explanations we already used in lectures and labs to be used as the basis for the new content of the book. In general we will follow the topics in the SG book, but we will rewrite everything, make it colorful, add lots of figures and diagrams to explain concepts visually, and add our own explanations.
 
 Update 11 May 2018 ====================
 EAL merged and edited all learning objectives, which constitute a list of topics to cover in each chapter.
