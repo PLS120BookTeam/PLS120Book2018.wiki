@@ -10,3 +10,14 @@ Remove stem and leaf.
 Expand concepts of sampling distribution in first page Ch. 04
 
 Look for examples, figures, explanations we already used in lectures and labs to be used as the basis for the new content of the book. In general we will follow the topics in the SG book, but we will rewrite everything, make it colorful, add lots of figures and diagrams to explain concepts visually, and add our own explanations.
+
+=== Labs ====
+
+Use Plant Science labs as in Canvas
+Translate Plant Science labs to Animal Science data posted in Canvas
+
+Lab translation assignments (start anytime)
+Cale 1 & 2
+Stephanie 3 & 4
+Emilio 5, 6 & 7
+Jennifer 8 & 9
